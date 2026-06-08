@@ -1,0 +1,14 @@
+C:\Users\USER\Documents\C#\EligeTuDestino\bin\Debug\net10.0\EligeTuDestino.exe
+C:\Users\USER\Documents\C#\EligeTuDestino\bin\Debug\net10.0\EligeTuDestino.deps.json
+C:\Users\USER\Documents\C#\EligeTuDestino\bin\Debug\net10.0\EligeTuDestino.runtimeconfig.json
+C:\Users\USER\Documents\C#\EligeTuDestino\bin\Debug\net10.0\EligeTuDestino.dll
+C:\Users\USER\Documents\C#\EligeTuDestino\bin\Debug\net10.0\EligeTuDestino.pdb
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\EligeTuDestino.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\EligeTuDestino.AssemblyInfoInputs.cache
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\EligeTuDestino.AssemblyInfo.cs
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\EligeTuDestino.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\EligeTuDestino.dll
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\refint\EligeTuDestino.dll
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\EligeTuDestino.pdb
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\EligeTuDestino.genruntimeconfig.cache
+C:\Users\USER\Documents\C#\EligeTuDestino\obj\Debug\net10.0\ref\EligeTuDestino.dll
